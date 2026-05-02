@@ -13,11 +13,11 @@ void main() {
       systemNavigationBarIconBrightness: Brightness.light,
     ),
   );
-  runApp(const MercedesApp());
+  runApp(const MercedesF1TeamApp());
 }
 
-class MercedesApp extends StatelessWidget {
-  const MercedesApp({super.key});
+class MercedesF1TeamApp extends StatelessWidget {
+  const MercedesF1TeamApp({super.key});
 
   @override
   Widget build(BuildContext context) {

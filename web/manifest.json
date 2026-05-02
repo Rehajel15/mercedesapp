@@ -1,11 +1,11 @@
 {
-    "name": "mercedesapp",
-    "short_name": "mercedesapp",
+    "name": "MercedesF1Team",
+    "short_name": "MercedesF1Team",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A simple app",
+    "background_color": "#0B0F12",
+    "theme_color": "#00D2BE",
+    "description": "Mercedes-AMG Petronas F1 Team — Flutter concept app",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [

@@ -90,12 +90,12 @@ BEGIN
         BLOCK "040904e4"
         BEGIN
             VALUE "CompanyName", "com.rehajel" "\0"
-            VALUE "FileDescription", "mercedesapp" "\0"
+            VALUE "FileDescription", "MercedesF1Team" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "mercedesapp" "\0"
+            VALUE "InternalName", "mercedes_f1_team" "\0"
             VALUE "LegalCopyright", "Copyright (C) 2026 com.rehajel. All rights reserved." "\0"
-            VALUE "OriginalFilename", "mercedesapp.exe" "\0"
-            VALUE "ProductName", "mercedesapp" "\0"
+            VALUE "OriginalFilename", "mercedes_f1_team.exe" "\0"
+            VALUE "ProductName", "MercedesF1Team" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

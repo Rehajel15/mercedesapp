@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
-        android:label="mercedesapp"
+        android:label="MercedesF1Team"
         android:name="${applicationName}"
         android:icon="@mipmap/launcher_icon">
         <activity

@@ -5,10 +5,10 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
-PRODUCT_NAME = mercedesapp
+PRODUCT_NAME = mercedes_f1_team
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.rehajel.mercedesapp
+PRODUCT_BUNDLE_IDENTIFIER = com.rehajel.mercedesf1team
 
 // The copyright displayed in application information
 PRODUCT_COPYRIGHT = Copyright © 2026 com.rehajel. All rights reserved.
